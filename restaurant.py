@@ -32,3 +32,4 @@ class Menu:
     def __str__(self):
         return "\n".join([str(food) for food in self.foods])
     
+print(Menu())
